@@ -15,6 +15,7 @@ body:
       options:
         - AE2 Traffic Monitor
         - AE2 Lights
+        - AE2 Tech Addon
         - "Create: Turbolifts"
         - FireCore
         - Auto Gui Scale

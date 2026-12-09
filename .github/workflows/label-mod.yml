@@ -22,6 +22,7 @@ jobs:
           case "$mod" in
             "AE2 Traffic Monitor") label="mod: ae2-traffic-monitor" ;;
             "AE2 Lights")          label="mod: ae2-lights" ;;
+            "AE2 Tech Addon")      label="mod: ae2-tech-addon" ;;
             "Create: Turbolifts")  label="mod: create-turbolifts" ;;
             "FireCore")            label="mod: firecore" ;;
             "Auto Gui Scale")      label="mod: auto-gui-scale" ;;
