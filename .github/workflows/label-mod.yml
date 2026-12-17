@@ -25,6 +25,7 @@ jobs:
             "AE2 Tech Addon")      label="mod: ae2-tech-addon" ;;
             "Create: Turbolifts")  label="mod: create-turbolifts" ;;
             "Wavelength")          label="mod: wavelength" ;;
+            "Budding Glowstone")   label="mod: budding-glowstone" ;;
             "FireCore")            label="mod: firecore" ;;
             "Auto Gui Scale")      label="mod: auto-gui-scale" ;;
             "QMK Extra Keybinds")  label="mod: qmk-extra-keybinds" ;;
