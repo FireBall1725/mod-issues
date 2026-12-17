@@ -16,6 +16,7 @@ body:
         - AE2 Lights
         - AE2 Tech Addon
         - "Create: Turbolifts"
+        - Wavelength
         - FireCore
         - Auto Gui Scale
         - QMK Extra Keybinds
@@ -32,6 +33,7 @@ body:
         - 26.1
         - 26.2
         - 26.3
+        - 26.4
         - Other (write it in the description)
     validations:
       required: true
